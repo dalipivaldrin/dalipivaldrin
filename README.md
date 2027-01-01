@@ -20,6 +20,10 @@ Am meisten lerne ich, wenn ich etwas ausprobiere. Ich wollte einen Assistenten w
 Was passiert, wenn das WLAN ausfällt und gleichzeitig jemand sein Passwort vergessen hat? Das System berechnet die Priorität, überwacht die Frist und hält jeden Schritt fest.
 **[▶ Direkt ausprobieren](https://dalipivaldrin.github.io/helpdesk-ticketsystem/)** · JavaScript
 
+### ✨ [Tagesfunke](https://github.com/dalipivaldrin/tagesfunke)
+Motivation, jedes Mal, wenn du aufs Handy schaust: ein Widget für den iPhone-Sperrbildschirm mit 300 eigenen Sprüchen. Thema, Farbe und Rhythmus wählst du selbst.
+**[▶ Widget zusammenstellen](https://dalipivaldrin.github.io/tagesfunke/)** · JavaScript · Scriptable
+
 ### 🤖 [Jarvis](https://github.com/dalipivaldrin/jarvis)
 Mein eigener Sprachassistent für den Mac. Er hört auf seinen Namen, versteht Deutsch, öffnet Apps, stellt Timer und merkt sich, was ich ihm sage. Auf Wunsch läuft das KI-Modell komplett lokal.
 Python · Ollama · Claude API
