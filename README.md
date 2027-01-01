@@ -1,8 +1,16 @@
 # Hoi, ich bin Valdrin 👋
 
-**Ich löse gern Probleme: zuerst für Kunden im Detailhandel, jetzt mit Code.**
+**Vom Verkaufsregal zum eigenen KI-Assistenten: Ich will wissen, wie Dinge funktionieren, und dann baue ich sie selbst.**
 
-Ich studiere Wirtschaftsinformatik mit Schwerpunkt Data Science an der ZHAW in Winterthur. Im Detailhandel habe ich gelernt, ruhig zu bleiben, wenn es hektisch wird, und Dinge so zu erklären, dass sie jeder versteht. Genau das möchte ich in den IT-Support mitnehmen.
+Angefangen habe ich mit einer Lehre im Detailhandel. Dort habe ich gelernt, was Menschen wirklich wollen: dass ihnen jemand zuhört und ihr Problem löst. Heute studiere ich Wirtschaftsinformatik mit Schwerpunkt Data Science an der ZHAW und verbinde beides, Menschen und Technik.
+
+Am meisten lerne ich, wenn ich etwas ausprobiere. Ich wollte einen Assistenten wie im Film, also entstand Jarvis. Ich wollte wissen, ob Trading-Bots wirklich Geld verdienen, also habe ich es nachgerechnet. Die Antwort hat mich überrascht.
+
+**Was mich antreibt**
+
+- 🤖 **Künstliche Intelligenz:** Mich interessiert, was sie im Alltag wirklich bringt, und wo sie danebenliegt.
+- 🚗 **Autos, vor allem BMW:** Ich will verstehen, was unter der Haube passiert. Bei der Fehlersuche ist es wie in der IT: erst verstehen, dann schrauben.
+- 🌍 **Sprachen:** Ich spreche Deutsch und Albanisch, dazu Englisch und Französisch. Gerade lerne ich Russisch.
 
 > 🔎 **Ich suche eine Stelle im IT-Support (1st Level), bis 80%, im Raum Zürich, Thurgau oder St. Gallen.**
 
@@ -26,9 +34,9 @@ Eine Web-App, mit der Studierende ihre Lernzeit in unter 30 Sekunden erfassen. M
 
 ## Kurz zu mir
 
-- 🎓 Bachelor Wirtschaftsinformatik (Data Science), ZHAW
+- 🎓 Bachelor Wirtschaftsinformatik (Data Science) an der ZHAW, Teilzeit, 5. Semester, Abschluss voraussichtlich 2028
 - 🛒 Detailhandelsfachmann EFZ
-- 🗣️ Deutsch und Albanisch (Muttersprache), Englisch (gut), Französisch (B1)
+- 🗣️ Deutsch und Albanisch (Muttersprache), Englisch (gut), Französisch (B1), Russisch (Anfänger)
 - 🛠️ Ich arbeite mit KI-Werkzeugen wie Claude und sage das auch offen
 
 🎮 Lust auf eine Pause? Ich habe auch Browserspiele gebaut: [Drini Fight](https://dalipivaldrin.github.io/drini-fight/) · [Drini Bird](https://dalipivaldrin.github.io/drini-bird/) · [Kai](https://dalipivaldrin.github.io/kai-stadtmissionen/)
