@@ -9,7 +9,7 @@ Am meisten lerne ich, wenn ich etwas ausprobiere. Ich wollte einen Assistenten w
 **Was mich antreibt**
 
 - 🤖 **Künstliche Intelligenz:** Mich interessiert, was sie im Alltag wirklich bringt, und wo sie danebenliegt.
-- 🚗 **Autos, vor allem BMW:** Ich will verstehen, was unter der Haube passiert. Bei der Fehlersuche ist es wie in der IT: erst verstehen, dann schrauben.
+- 📊 **Daten:** Ich glaube erst an eine Idee, wenn die Zahlen sie bestätigen. Oder widerlegen.
 - 🌍 **Sprachen:** Ich spreche Deutsch und Albanisch, dazu Englisch und Französisch. Gerade lerne ich Russisch.
 
 > 🔎 **Ich suche eine Stelle im IT-Support (1st Level), bis 80%, im Raum Zürich, Thurgau oder St. Gallen.**
