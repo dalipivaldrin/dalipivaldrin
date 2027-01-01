@@ -19,7 +19,7 @@ Was passiert, wenn das WLAN ausfällt und gleichzeitig jemand sein Passwort verg
 **[▶ Direkt ausprobieren](https://dalipivaldrin.github.io/helpdesk-ticketsystem/)** · JavaScript
 
 ### ✨ [Tagesfunke](https://github.com/dalipivaldrin/tagesfunke)
-Motivation, jedes Mal, wenn du aufs Handy schaust: ein Widget für den iPhone-Sperrbildschirm mit 300 eigenen Sprüchen. Thema, Farbe und Rhythmus wählst du selbst.
+Schöne Worte, jedes Mal, wenn du aufs Handy schaust: ein Widget für den iPhone-Sperrbildschirm mit 1000 eigenen Sprüchen, von Liebe bis Motivation, in zwölf Sprachen.
 **[▶ Widget zusammenstellen](https://dalipivaldrin.github.io/tagesfunke/)** · JavaScript · Scriptable
 
 ### 🤖 [Jarvis](https://github.com/dalipivaldrin/jarvis)
