@@ -10,9 +10,7 @@ Am meisten lerne ich, wenn ich etwas ausprobiere. Ich wollte einen Assistenten w
 
 - 🤖 **Künstliche Intelligenz:** Mich interessiert, was sie im Alltag wirklich bringt, und wo sie danebenliegt.
 - 📊 **Daten:** Ich glaube erst an eine Idee, wenn die Zahlen sie bestätigen. Oder widerlegen.
-- 🌍 **Sprachen:** Ich spreche Deutsch und Albanisch, dazu Englisch und Französisch. Gerade lerne ich Russisch.
-
-> 🔎 **Ich suche eine Stelle im IT-Support (1st Level), bis 80%, im Raum Zürich, Thurgau oder St. Gallen.**
+- 🌍 **Sprachen:** Ich spreche Deutsch und Albanisch, dazu Englisch und Französisch.
 
 ## Das habe ich gebaut
 
@@ -40,7 +38,7 @@ Eine Web-App, mit der Studierende ihre Lernzeit in unter 30 Sekunden erfassen. M
 
 - 🎓 Bachelor Wirtschaftsinformatik (Data Science) an der ZHAW, Teilzeit, 5. Semester, Abschluss voraussichtlich 2028
 - 🛒 Detailhandelsfachmann EFZ
-- 🗣️ Deutsch und Albanisch (Muttersprache), Englisch (gut), Französisch (B1), Russisch (Anfänger)
+- 🗣️ Deutsch und Albanisch (Muttersprache), Englisch (gut), Französisch (B1)
 - 🛠️ Ich arbeite mit KI-Werkzeugen wie Claude und sage das auch offen
 
-🎮 Lust auf eine Pause? Ich habe auch Browserspiele gebaut: [Drini Fight](https://dalipivaldrin.github.io/drini-fight/) · [Drini Bird](https://dalipivaldrin.github.io/drini-bird/) · [Kai](https://dalipivaldrin.github.io/kai-stadtmissionen/)
+🎮 Lust auf eine Pause? Ich habe auch Browserspiele gebaut: [Drini Fight](https://dalipivaldrin.github.io/drini-fight/) · [Kai](https://dalipivaldrin.github.io/kai-stadtmissionen/)
